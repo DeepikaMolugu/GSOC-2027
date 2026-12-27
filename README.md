@@ -1,2 +1,2 @@
 # GSOC-2027
-My open source learning journey
+Exploring open-source projects and contributing to the developer community.
